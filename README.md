@@ -116,7 +116,7 @@ Desenvolvimento, manutenção e integração de aplicações Web e Mobile, com e
 ## 📫 Contato
 
 - https://thiagoflausino.com
-- @otal_thiagu
+- [@Otal_thiagu](https://www.instagram.com/otal_thiagu/)
 - @Bra1n14c
 
 ---

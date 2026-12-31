@@ -115,7 +115,7 @@ Desenvolvimento, manutenção e integração de aplicações Web e Mobile, com e
 
 ## 📫 Contato
 
-- 🌐 **Portfólio:** https://thiagoflausino.com (desatualizado no momento)
+- 🌐 **Portfólio:** https://thiagoflausino.com
 
 ---
 

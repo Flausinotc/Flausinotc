@@ -25,56 +25,56 @@ Também trabalho com infraestrutura em nuvem, administração de servidores Linu
 
 ### 💻 Desenvolvimento de Software
 
-**Linguagens**
+Linguagens
 `JavaScript` `PHP` `Python` `SQL` `Dart`
 
-**Frontend**
+Frontend
 `React` `HTML5` `CSS3` `Tailwind CSS`
 
-**Mobile**
+Mobile
 `Flutter`
 
-**Backend & Integrações**
+Backend & Integrações
 `PHP` `REST APIs` `Webhooks` `Node.js`
 
-**Banco de Dados**
+Banco de Dados
 `MySQL`
 
 ### 🛡️ Cybersecurity & Ethical Hacking
 
-**Sistemas Operacionais**
+Sistemas Operacionais
 `Kali Linux` `Ubuntu` `Linux`
 
-**Reconhecimento & Enumeração**
+Reconhecimento & Enumeração
 `Nmap` `Masscan` `Netdiscover` `Gobuster` `Feroxbuster` `Amass` `theHarvester`
 
-**Análise de Aplicações Web**
+Análise de Aplicações Web
 `Burp Suite` `OWASP ZAP` `Nikto` `SQLmap` `Wappalyzer`
 
-**Frameworks de Segurança & Exploração**
+Frameworks de Segurança & Exploração
 `Metasploit Framework` `SearchSploit` `Impacket` `Responder`
 
-**Command & Control (C2)**
+Command & Control (C2)
 `Sliver C2` `Mythic C2` `Covenant`
 
-**Análise & Engenharia Reversa**
+Análise & Engenharia Reversa
 `Ghidra` `GDB` `strings` `YARA`
 
-**Metodologias & Referências**
+Metodologias & Referências
 `OWASP Top 10` `MITRE ATT&CK` `PTES` `CVE` `CWE`
 
 ### ☁️ Infraestrutura & Cloud
 
-**Cloud Computing**
+Cloud Computing
 `Oracle Cloud Infrastructure (OCI)`
 
-**Sistemas & Servidores**
+Sistemas & Servidores
 `Ubuntu Server` `Linux` `Apache`
 
-**Containers & Versionamento**
+Containers & Versionamento
 `Docker` `Git` `GitHub`
 
-**Administração**
+Administração
 `SSH` `DNS` `SSL/TLS` `Hospedagem Web`
 
 ### ⚙️ Automação & Integrações
